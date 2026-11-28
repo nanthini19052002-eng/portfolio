@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POSEIFY - Modeling Agency</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">☻</span> POSEIFY</a>
+    <button class="menu-button" aria-label="Toggle navigation">☰</button>
+    <nav class="navigation">
+      <a class="active" href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#services">SERVICES</a>
+      <div class="dropdown">
+        <a href="#pages">PAGES <span class="chevron">⌄</span></a>
+        <div class="dropdown-menu">
+          <a href="#models">Our Models</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#testimonials">Testimonials</a>
+        </div>
+      </div>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <a class="download" href="#contact">Download Now</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <button class="slide-arrow prev" aria-label="Previous slide">‹</button>
+      <div class="hero-content">
+        <div class="welcome-line"><span></span><p>WELCOME</p><span></span></div>
+        <h1 id="hero-title">MODELING AGENCY</h1>
+        <p class="hero-description" id="hero-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br> Sed erat lectus, venenatis sit amet egestas eget, aliquet a nisl.</p>
+        <a class="explore" href="#about">Explore More</a>
+      </div>
+      <button class="slide-arrow next" aria-label="Next slide">›</button>
+      <div class="slide-dots"><button class="dot selected" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div>
+    </section>
+
+    <section class="content-section" id="about">
+      <p class="pink-label">WHO WE ARE</p><h2>Welcome to Poseify</h2>
+      <p>We bring talent, creativity and confidence together. Discover new opportunities and make your mark in the world of fashion.</p>
+    </section>
+    <section class="content-section dark-section" id="services">
+      <p class="pink-label">WHAT WE DO</p><h2>Our Services</h2>
+      <div class="service-row"><article><h3>Fashion Shows</h3><p>Runway events and fashion experiences.</p></article><article><h3>Photo Shoots</h3><p>Creative campaigns and professional portfolios.</p></article><article><h3>Model Management</h3><p>Guidance and opportunities for new talent.</p></article></div>
+    </section>
+    <section class="content-section" id="models">
+      <p class="pink-label">OUR TALENT</p><h2>Meet Our Models</h2>
+      <div class="model-row">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600" alt="Fashion model">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600" alt="Fashion model">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600" alt="Fashion model">
+      </div>
+    </section>
+    <section class="content-section dark-section" id="gallery">
+      <p class="pink-label">PORTFOLIO</p><h2>Our Gallery</h2><p>Fashion, beauty and creative stories.</p>
+    </section>
+    <section class="content-section" id="testimonials">
+      <p class="pink-label">TESTIMONIALS</p><h2>What People Say</h2><p>“A creative and professional team. A wonderful experience from start to finish.”</p>
+    </section>
+    <section class="content-section dark-section" id="contact">
+      <p class="pink-label">GET IN TOUCH</p><h2>Contact Poseify</h2><p>Ready to begin your modeling journey? Get in touch with our team.</p>
+      <a class="explore" href="mailto:hello@poseify.example">Contact Us</a>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> POSEIFY. All Rights Reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
